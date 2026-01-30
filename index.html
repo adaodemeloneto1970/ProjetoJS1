@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pearson Hardman</title>
+    <!-- Alteração do Icone (Logo da Marca na página (busca) -->
+    <link rel="shortcut icon" href="img/favicon.ico" type:"image/x-icon" />
+    <!-- Googlle Fonts (permite carregar outras fontes além das padrão) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <!-- Bootstaop Icons (permite colocar ícones dentro da página)-->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Estilos (arquivo css que estilizará a página !!)-->
+    <link rel="stylesheet" href="css/styles.css" /> 
+    <!--scripts-->
+    <script src="js/scripts.js" defer></script>
+</head>
+  <body>
+    <!--  Cabeçalho e Banners -->
+    <header id="header">  <!--Cabeçalho-->
+      <div id="inner-header">  
+        <h2 id="brand"> Pearson Hardman</h2> <!--título-->
+        <nav id="navbar"> <!--barra de navegação-->
+          <!--Menu de ancoragem (não link para outra página)-->
+          <a href="#header"> Início</a>
+          <a href="#expertise-areas"> Serviços</a>
+          <a href="#about"> Sobre</a>
+          <a href="#team"> Time</a>
+          <a href="#contact"> Contato</a>
+        </nav>
+        <!--Menu Mobile-->    
+        <i class="bi bi-list" id="menu"> </i>
+        <nav  id="mobile-navbar"> <!--barra de navegação-->
+          <!--Menu de ancoragem (não link para outra página)-->
+          <i class="bi bi-x-lg" id="close-menu"></i>
+          <a href="#header"> Início</a>
+          <a href="#expertise-areas"> Serviços</a>
+          <a href="#about"> Sobre</a>
+          <a href="#team"> Time</a>
+          <a href="#contact"> Contato</a>
+        </nav>  
+      </div>
+      <div class="banner">
+        <!--Para quadrado vermelho sobre o texto-->
+        <span class="square"> </span>
+        <h2>Melhores experts em direito do Brasil</h2>
+        <p> Os advogados mais bem qualificados estão aqui, agende uma reunião e conheça nosso time </p>
+      </div>
+      <div class="banner">
+        <span class="square"></span>
+        <h2>Conheça o nosso time</h2>
+        <p>
+          Veja as especialidades dos nossos advogados, e entenda como eles podem
+          lhe ajudar
+        </p>
+      </div>
+      <div class="banner">
+        <span class="square"></span>
+        <h2>Os nossos resultados</h2>
+        <p>
+          Confira as nossas métricas e conheça os resultados que já obtivemos
+        </p>
+      </div>
+     <!--3 quadrados pequenos na parte de baixo do cabeçalho -->
+      <div class="dots">  
+        <div class="dot"> </div>
+        <div class="dot"> </div>
+        <div class="dot"> </div>
+      </div>
+    </header>
+    <!--Áreas de Atuação-->
+    <main id="expertise-areas" class="text-image-section">
+      <div id="expertise-information" class="text-container">
+        <p class="section-subtitle"> Áreas de Atuação </p>
+        <h3 class="section-title"> Nossos especialistas podem ajudar você em direito civil, ambiental e empresarial</h3>
+        <a href="#" class="btn"> Saiba Mais</a>
+      </div>
+      <!--Imagem -->
+      <div id="expertise-image-container" class="image-container">
+        <i class="bi bi-people"></i>
+        <img src="img/employees_banner.jpg" alt="Advogados da Pearson Hardman" />
+      </div>
+     
+      <div id="other-services">
+        <!--1 Serviço-->
+        <div class="service">
+          <img src="img/bank.jpg" alt="banco"/>
+          <i class="bi bi-bank"></i>
+          <div class="service-info"> 
+            <h4>Bancos e Finanças Pessoais </h4>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum officiis reprehenderit voluptatem maiores dolores eos totam hic natus? Tenetur aut eius totam saepe ducimus laboriosam et minima iusto tempora sed.</p>
+          </div>
+        </div>
+        <!--2 Serviço-->
+        <div class="service">
+          <img src="img/construction.jpg" alt="Construção"/>
+          <i class="bi bi-bricks"></i>
+          <div class="service-info"> 
+            <h4>Construção de Imóveis sem escritura </h4>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum officiis reprehenderit voluptatem maiores dolores eos totam hic natus? Tenetur aut eius totam saepe ducimus laboriosam et minima iusto tempora sed.</p>
+          </div>
+        </div>
+        <!--3 Serviço-->
+        <div class="service">
+          <img src="img/company.jpg" alt="Empresa"/>
+          <i class="bi bi-building"></i>
+          <div class="service-info"> 
+            <h4>Empresas e Funcionários </h4>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum officiis reprehenderit voluptatem maiores dolores eos totam hic natus? Tenetur aut eius totam saepe ducimus laboriosam et minima iusto tempora sed.</p>
+          </div>
+        </div>  
+      </div>
+
+    </main>
+
+<!--Sobre Nós -->
+
+<section id="about">
+  <div id="about-text">
+    <p class "section-subtitle"> Sobre Nós </p>
+   <h3 class="section-title">
+          Uma empresa que tem o foco no cliente, aconselhando da melhor forma e
+          conseguindo os melhores resultados
+    </h3>
+    <!--1 -->
+    <div class="about-description"> 
+      <i class="bi bi-briefcase"></i>
+      <div> 
+        <h4> Advogados atualizados</h4>
+        <p> Nós promovemos treinamentos mensais a todos os nossos
+              colaboradores</p>
+      </div>
+    </div>
+    <!--2 -->
+    <div class="about-description"> 
+      <i class="bi bi-book"></i>
+      <div> 
+        <h4> Domínio das leis</h4>
+        <p>  Nossos colaboradores são especializados em várias áreas do
+              Direito, dominando as principais leis em suas especialidades</p>
+      </div>
+    </div>
+  </div>
+  <div id="about-data">
+      <!--1-->
+      <div class="data">
+          <i class="bi bi-person"></i>
+          <p class="number">50</p>
+          <p class="text">Advogados</p>
+      </div>
+      <!--2-->
+      <div class="data">
+          <i class="bi bi-check-all"></i>
+          <p class="number">789</p>
+          <p class="text">Casos resolvidos</p>
+      </div>
+      <!--3-->
+      <div class="data">
+          <i class="bi bi-building"></i>
+          <p class="number">40</p>
+          <p class="text">Clientes</p>
+      </div>
+      <!--4-->
+      <div class="data">
+          <i class="bi bi-trophy"></i>
+          <p class="number">7</p>
+          <p class="text">Prêmios empresariais</p>
+      </div>
+  </div>
+</section>
+
+<!--Depoimentos-->
+<section id="testimonials" class="text-image-section">
+  <div id=""testimonial-information" class="text-container">
+    <p class="section-subtitle"> Depoimentos de clientes</p>
+    <h3 class="section-title">
+      A person Hardman resolveu meu caso mito rápido, recomendo a todos.
+    </h3>
+    <div class="author">
+        <div class="author-info">
+          <p class="author-name"> Jhon Doe </p>
+          <p class="author-job">  CEO da Empresa</p>
+        </div>
+        <img src="img/author_1.jpg" alt="Jhon Doe"/>
+    </div>
+    <h3 class="section-title">
+      O melhor escritório que eu já contratei, conseguimos resolver um caso que durava décadas.
+    </h3>
+    <div class="author">
+        <div class="author-info">
+          <p class="author-name"> Paul Clinton </p>
+          <p class="author-job">  Gerente de Projetos</p>
+        </div>
+        <img src="img/author_2.jpg" alt="Paul Clinton"/>
+    </div>
+  </div>
+  <div id="testimonial-image-container" class="image-container">
+    <i class="bi bi-quote"></i>
+    <img src="img/court.jpg" alt="Advogado em um tribunal" />
+  </div>
+</section>
+<!--colaboradores-->
+<section id="team">
+  <span class="square"> </span>
+  <h2>
+      A <span>Person Hardman</span> tem um time de especialistas a sua disposição.
+  </h2>
+  <div class="employees">
+    <div class="employee">
+      <img src="img/mike.jpg" alt="Mike Ross" />
+      <p class="employee-name"> Mike Ross</p>
+      <p class="employee-role"> Advogados</p>
+    </div>
+    <div class="employee">
+      <img src="img/harvey.png" alt="Harvey specter" />
+      <p class="employee-name"> Harver Specter</p>
+      <p class="employee-role"> Advogado Sênior</p>
+    </div>
+    <div class="employee">
+      <img src="img/louis.jpg" alt="Louis Litt" />
+      <p class="employee-name"> Louis Litt</p>
+      <p class="employee-role"> Advogado</p>
+    </div>
+    <div class="employee">
+      <img src="img/jessica.jpg" alt="Jessica Pearson" />
+      <p class="employee-name"> Jessica Pearson</p>
+      <p class="employee-role"> CEO</p>
+    </div>
+  </div>
+</section>
+
+<!--Contato-->
+<section id="contact" class="text-image-section">
+  <div id="contat-image-container" class="image-container">
+    <img src="img/office.jpg" alt="Advogados no escritório"/>
+  </div>
+  <div id="contact-information" class="text-container">
+    <i class="bi bi-envelope"> </i>
+    <p class="section-subtitle"> Entre em contato </p>
+    <form>
+      <div class="form-control">
+          <input type="text" name="name" id="name" placeholder="Nome" />
+          <input type="email" name="email" id="email" placeholder="E-mail" />
+      </div>
+      <input type="text" name="phone" id="phone" placeholder="Telefone" />
+      <textarea name="message" id="message" placeholder="Sua messagem ...">
+      </textarea>
+      <input type="submit" value="Enviar" class="btn"/>
+    </form>
+  </div>
+</section>
+
+    <!-- Rodapé -->
+    <footer id="footer">
+      <div class="contact-info">
+        <div class="footer-brand">
+          <h2>Pearson Hardman</h2>
+          <p>O advogado certo para a sua empresa</p>
+        </div>
+        <p><i class="bi bi-geo-alt"></i> Rua dos Advogados, 1415</p>
+        <p><i class="bi bi-telephone"></i> (99) 9999-9999</p>
+        <p><i class="bi bi-envelope"></i> contato@pearsonhardman.com</p>
+        <div class="social-networks">
+          <p>Siga-nos:</p>
+          <div class="networks">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="links-container">
+        <h4>Outros serviços</h4>
+        <nav>
+          <a href="#">Propriedade intelectual</a>
+          <a href="#">LGPD</a>
+          <a href="#">Direito internacional</a>
+          <a href="#">Processos</a>
+        </nav>
+      </div>
+      <div class="links-container">
+        <h4>Páginas</h4>
+        <nav>
+          <a href="#">Termos e condições</a>
+          <a href="#">Política de privacidade</a>
+          <a href="#">Fale com um especialista</a>
+          <a href="#">FAQ</a>
+        </nav>
+      </div>
+      <div class="links-container">
+        <h4>Consulta grátis</h4>
+        <div class="phone-number">
+          <i class="bi bi-telephone"></i>
+          <p>(99) 9999-9999</p>
+        </div>
+        <p class="phone-info">
+          Este telefone é especial para tratar de casos já em andamento
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
